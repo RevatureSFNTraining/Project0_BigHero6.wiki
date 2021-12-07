@@ -1,5 +1,3 @@
-Placeholder for 7 December 2021 stand up
-
 ## Lee
 
 * Update: learned about kanban, updated repository
