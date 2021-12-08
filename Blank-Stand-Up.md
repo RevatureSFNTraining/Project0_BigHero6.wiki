@@ -18,7 +18,7 @@
 * Struggle: 
 * Plans: 
 
-## Philip
+## Phillip
 
 * Update: 
 * Struggle: 
