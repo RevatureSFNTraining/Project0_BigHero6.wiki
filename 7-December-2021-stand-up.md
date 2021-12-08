@@ -16,7 +16,7 @@
 * Struggle: tend to skim through TOS on trailblazer 
 * Plans: try out trailblazer modules
 
-## Philip
+## Phillip
 
 * Update: downloaded powerpoint 4 SDLC, found udemy study guides for certs
 * Struggle: remember concepts from SDLC
