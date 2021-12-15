@@ -21,7 +21,7 @@
 ## Phillip
 
 * Update: Figured out how to get Request API data 
-* Struggle: displaying the data with css in a proper way
+* Struggle: displaying the data with css in a proper way and time management 
 * Plans: Working more on Project 0 
 
 ## Aileen
