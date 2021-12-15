@@ -27,7 +27,7 @@
 ## Aileen
 
 * Update: Finished wireframe, worked on home page
-* Struggle: Dont know much about html and css, not rendering in lwc, making a frame
+* Struggle: Dont know much about html and css, not rendering in lwc, making a frame. Figuring out how to do commits onto her branch.
 * Plans: Keep working on the webpage
 
 ## Trevor
