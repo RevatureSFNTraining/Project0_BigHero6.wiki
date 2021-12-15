@@ -20,9 +20,9 @@
 
 ## Phillip
 
-* Update: added lightning components to document studied for qc
-* Struggle: fetching api
-* Plans: finish components and start trailhead for pd1
+* Update: Figured out how to get Request API data 
+* Struggle: displaying the data with css in a proper way
+* Plans: Working more on Project 0 
 
 ## Aileen
 
