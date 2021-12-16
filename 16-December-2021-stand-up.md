@@ -26,9 +26,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Styling. the website and creating a web component hierarchy, sketched an ERD
+* Struggle: CSS styling.
+* Plans: Add interactivity to components, use a `for:each` to display content, work on component messaging.
 
 ## Alonso
 
