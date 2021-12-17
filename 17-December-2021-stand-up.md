@@ -1,4 +1,4 @@
-### Date/Topic
+### 17 Dec - ERD, pd1, data modeling and security.
 
 ## Lee
 
