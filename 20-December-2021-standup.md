@@ -24,6 +24,6 @@ Struggle: forgot ui but was able to do it
 Plan: quizzes
 
 # Aileen
-* nothing
+* nothing but trailheads
 Struggle: nothing
 Plan: Catch up 
