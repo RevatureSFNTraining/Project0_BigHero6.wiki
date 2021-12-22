@@ -19,9 +19,9 @@ Struggle: no struggles
 Plans: Complete project0
 
 Aileen
-Update: 
-Struggle:
-Plans: 
+Update: Finished the UI trailhead lessons
+Struggle: UI in Salesforce
+Plans: Continue to work with UI
 
 Trevor
 Update: Finished the schema builder and worked through the trailheads for security and UI
