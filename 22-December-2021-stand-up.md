@@ -14,9 +14,9 @@ Struggle: home improvement work creating difficulty with audio today
 Plans: UI customization, retaking the quizzes and studying for the PD1
 
 Phillip
-Update: 
-Struggle:
-Plans:
+Update: Studied the data management tools and PD1
+Struggle: no struggles
+Plans: Complete project0
 
 Aileen
 Update: 
