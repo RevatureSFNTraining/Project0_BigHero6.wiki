@@ -15,7 +15,7 @@
 ## Alonso
 
 * Update: took pd1 practice exam 
-* Struggle: syntax of apex
+* Struggle: minor syntax problem with soql
 * Plans: continue working on project 0
 
 ## Phillip
