@@ -2,36 +2,36 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Looked over doc for SOQL and SOSL
+* Struggle: Figure out which to use of SOQL and SOSL
+* Plans: Do some Trailheads, work on project 0
 
 ## Clayten
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished UI stuff
+* Struggle: Nothing
+* Plans: Grinding out process automation over the weekend
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Took PD1 Practice Exam
+* Struggle: Juggling things over the weekend
+* Plans: Finish Project 0 and take the PD1 Practice Exam a second time
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Worked on Project 0
+* Struggle: Nothing at the moment
+* Plans: Work on Project 0
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Apex basics in Trailheads, 
+* Struggle: Still catching up
+* Plans: Finish SOQL and SOSL today, resume Project 0 tomorrow, PD1 Practice Exam
 
 ## Trevor
 
-* Update: 
+* Update: Learned about Apex
 * Struggle: 
-* Plans: 
+* Plans: Working on the project this weekend
