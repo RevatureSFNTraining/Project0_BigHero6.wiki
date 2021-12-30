@@ -33,5 +33,7 @@
 ## Trevor
 
 * Update: Learned about Apex
-* Struggle: 
+* Struggle: Nothing at the moment
 * Plans: Working on the project this weekend
+
+Trevor suggested we get together over the holiday weekend to help each other out with Project 0. We'll do so, we'll coordinate the logistics of that through our Discord channel.
