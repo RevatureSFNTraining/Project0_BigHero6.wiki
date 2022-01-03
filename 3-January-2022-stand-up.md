@@ -32,6 +32,6 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Pondering process automation
+* Struggle: Prioritizing
+* Plans: Finish process automation
