@@ -26,9 +26,9 @@
 
 ## Clayten
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Started and finished sales and service cloud 
+* Struggle: Nothing
+* Plans: to do process automation
 
 ## Alonso
 
