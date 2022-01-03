@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Worked through security and UI of Project 0
+* Struggle: Had difficulty with field visibility
+* Plans: Finish process automation and record project
 
 ## Clayten
 
