@@ -2,36 +2,36 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished UI
+* Struggle: None
+* Plans: Get flows done
 
 ## Clayten
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Got flows done
+* Struggle: None
+* Plans: Start on recording
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Have it all mapped out in my mind
+* Struggle: Strange problem with GitHub
+* Plans: Going to make a few fictional users
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished process builder, flows
+* Struggle: None
+* Plans: Get automation done, recording
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Able to do security, decided to use custom settings for profile
+* Struggle: Figuring out how to get objects to show up on the tab
+* Plans: Finish Project 0
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Created process automation
+* Struggle: Making the flows
+* Plans: Flesh out the project some more
