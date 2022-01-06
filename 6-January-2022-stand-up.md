@@ -2,35 +2,36 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: studying for pd1
+* Struggle: making time for practice exam
+* Plans: take the practice exam
 
 ## Clayten
 
-* Update:
-* Struggle: 
-* Plans: 
+* Update: presented and did recording, then rested
+* Struggle: all good
+* Plans: pd1 study
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: resting, worked on powerpoint
+* Struggle: sick :(
+* Plans: rest, study for pd1, practice exam on friday and do presentation for p0
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: do p0 video, finished p0 app, took first pd1 practice test
+* Struggle: profiles
+* Plans: pd1 prep, take 
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: did the project 0 presentation
+* Struggle: nerves
+* Plans: take practice exam 
+
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: did p0 presentation, got xfinity installed!
+* Struggle: too many last-minute changes
+* Plans: taking pd1 practice exam tonight and tomorrow
